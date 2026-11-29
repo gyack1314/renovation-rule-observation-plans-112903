@@ -1,0 +1,80 @@
+{
+  "known": {
+    "west": {
+      "gate": null,
+      "north": null,
+      "side": false
+    },
+    "east": {
+      "lag": false
+    }
+  },
+  "budget": 2,
+  "devices": {
+    "desk": [
+      "gate",
+      "north",
+      "side"
+    ],
+    "room": [
+      "lag"
+    ]
+  },
+  "events": [
+    [
+      "study",
+      "west"
+    ],
+    [
+      "approve",
+      [
+        "gate",
+        "north"
+      ]
+    ],
+    [
+      "measure",
+      "gate",
+      true,
+      "t1"
+    ],
+    [
+      "unavailable",
+      "north"
+    ],
+    [
+      "measure",
+      "north",
+      true,
+      "t2"
+    ],
+    [
+      "recheck",
+      "west"
+    ]
+  ],
+  "control": {
+    "sameEpoch": [
+      [
+        "measure",
+        "gate",
+        true,
+        "t2"
+      ],
+      [
+        "measure",
+        "north",
+        true,
+        "t2"
+      ]
+    ],
+    "westOther": {
+      "gate": false,
+      "north": null,
+      "side": false
+    },
+    "closedOnly": [
+      "lag"
+    ]
+  }
+}

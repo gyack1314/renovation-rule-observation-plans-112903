@@ -1,0 +1,8 @@
+facts gate,north,side,lag in boolean
+rule allow west if gate and (north or side)
+rule allow east if not lag
+require never close east for west test
+observe gate cost 1
+observe north cost 1
+observe side cost 2
+observe lag cost 1 needs closed east
